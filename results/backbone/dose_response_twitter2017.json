@@ -1,0 +1,184 @@
+{
+  "dataset": "twitter2017",
+  "rows": [
+    {
+      "backbone": "bertbase",
+      "label": "BERT-base",
+      "text_F1": 0.84886,
+      "gated_mean": 0.85094,
+      "gated_gain": 0.002080000000000082,
+      "gated_paired_p": 0.5474684370855658,
+      "coattn_mean": 0.84554,
+      "coattn_gain": -0.0033199999999999896,
+      "coattn_paired_p": 0.4296223219142874,
+      "caption_mean": 0.84924,
+      "caption_gain": 0.00038000000000004697,
+      "caption_paired_p": 0.9241591930409465
+    },
+    {
+      "backbone": "roberta",
+      "label": "RoBERTa-base",
+      "text_F1": 0.8711599999999999,
+      "gated_mean": 0.8692,
+      "gated_gain": -0.0019599999999999618,
+      "gated_paired_p": 0.5230909895750084,
+      "coattn_mean": 0.87126,
+      "coattn_gain": 0.00010000000000010001,
+      "coattn_paired_p": 0.9689572488653573,
+      "caption_mean": 0.87092,
+      "caption_gain": -0.00023999999999990695,
+      "caption_paired_p": 0.9576272358539821
+    },
+    {
+      "backbone": "electra",
+      "label": "ELECTRA-base",
+      "text_F1": 0.87218,
+      "gated_mean": 0.87462,
+      "gated_gain": 0.0024399999999999977,
+      "gated_paired_p": 0.352113344870717,
+      "coattn_mean": 0.87444,
+      "coattn_gain": 0.0022600000000000398,
+      "coattn_paired_p": 0.20288763486970685,
+      "caption_mean": 0.87386,
+      "caption_gain": 0.0016800000000000148,
+      "caption_paired_p": 0.32770968625607133
+    },
+    {
+      "backbone": "debertabase",
+      "label": "DeBERTa-v3-base",
+      "text_F1": 0.89856,
+      "gated_mean": 0.8968,
+      "gated_gain": -0.0017599999999999838,
+      "gated_paired_p": 0.4966693506246638,
+      "coattn_mean": 0.8944,
+      "coattn_gain": -0.0041600000000000525,
+      "coattn_paired_p": 0.11557076249483567,
+      "caption_mean": 0.89682,
+      "caption_gain": -0.0017400000000000748,
+      "caption_paired_p": 0.05360111814152346
+    },
+    {
+      "backbone": "debertalarge",
+      "label": "DeBERTa-v3-large",
+      "text_F1": 0.90008,
+      "gated_mean": 0.88324,
+      "gated_gain": -0.016839999999999966,
+      "gated_paired_p": 0.011241194192485482,
+      "coattn_mean": 0.88846,
+      "coattn_gain": -0.011619999999999964,
+      "coattn_paired_p": 0.024653037611349404,
+      "caption_mean": 0.88774,
+      "caption_gain": -0.012340000000000018,
+      "caption_paired_p": 0.006613658204073003
+    }
+  ],
+  "holm_adjusted_p": {
+    "debertalarge/caption": 0.09920487306109504,
+    "debertalarge/gated": 0.15737671869479675,
+    "debertalarge/coattn": 0.32048948894754226,
+    "debertabase/caption": 0.6432134176982816,
+    "debertabase/coattn": 1.0,
+    "electra/coattn": 1.0,
+    "electra/caption": 1.0,
+    "electra/gated": 1.0,
+    "bertbase/coattn": 1.0,
+    "debertabase/gated": 1.0,
+    "roberta/gated": 1.0,
+    "bertbase/gated": 1.0,
+    "bertbase/caption": 1.0,
+    "roberta/caption": 1.0,
+    "roberta/coattn": 1.0
+  },
+  "trends": {
+    "gated": {
+      "points": [
+        [
+          0.84886,
+          0.002080000000000082
+        ],
+        [
+          0.8711599999999999,
+          -0.0019599999999999618
+        ],
+        [
+          0.87218,
+          0.0024399999999999977
+        ],
+        [
+          0.89856,
+          -0.0017599999999999838
+        ],
+        [
+          0.90008,
+          -0.016839999999999966
+        ]
+      ],
+      "fit": {
+        "slope": -0.2536684455203701,
+        "intercept": 0.2195555114657324,
+        "r2": 0.47480967356667647,
+        "slope_p": 0.19813779088789008
+      }
+    },
+    "coattn": {
+      "points": [
+        [
+          0.84886,
+          -0.0033199999999999896
+        ],
+        [
+          0.8711599999999999,
+          0.00010000000000010001
+        ],
+        [
+          0.87218,
+          0.0022600000000000398
+        ],
+        [
+          0.89856,
+          -0.0041600000000000525
+        ],
+        [
+          0.90008,
+          -0.011619999999999964
+        ]
+      ],
+      "fit": {
+        "slope": -0.13934440485477817,
+        "intercept": 0.11901979732251085,
+        "r2": 0.3177690320533084,
+        "slope_p": 0.32233108582766357
+      }
+    },
+    "caption": {
+      "points": [
+        [
+          0.84886,
+          0.00038000000000004697
+        ],
+        [
+          0.8711599999999999,
+          -0.00023999999999990695
+        ],
+        [
+          0.87218,
+          0.0016800000000000148
+        ],
+        [
+          0.89856,
+          -0.0017400000000000748
+        ],
+        [
+          0.90008,
+          -0.012340000000000018
+        ]
+      ],
+      "fit": {
+        "slope": -0.17685294990074849,
+        "intercept": 0.1528546013084405,
+        "r2": 0.4486484614132492,
+        "slope_p": 0.21612246848108296
+      }
+    }
+  }
+}

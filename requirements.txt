@@ -1,0 +1,16 @@
+# Install with: pip install -r requirements.txt
+# (Install torch separately first for the right CUDA wheel; see README Step 1.)
+
+transformers==4.40.2
+pytorch-crf==0.7.2
+seqeval>=1.2.2
+scikit-learn
+matplotlib>=3.7
+Pillow>=10.0
+tqdm
+gdown                 # only needed to fetch the image archive
+
+# torch / torchvision deliberately not pinned here -- install with the
+# correct CUDA wheel index, e.g.:
+#   pip install torch==2.3.1 torchvision==0.18.1 \
+#       --index-url https://download.pytorch.org/whl/cu121

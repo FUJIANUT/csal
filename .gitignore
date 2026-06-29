@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local data and generated artifacts
+data/
+outputs/
+outputs_backbone/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.bin
+
+# Manuscripts and compiled paper artifacts are intentionally excluded.
+paper/
+manuscript/
+*.tex
+*.pdf
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.png
+*.jpg
+*.jpeg
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
